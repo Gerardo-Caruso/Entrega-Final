@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrega Final</title>
+
+    <!-- Mis estilos CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS de Toastify -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    
+    <!-- JS de Toastify -->
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+    <!-- JS de SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- link a app.js -->
+    <script src="./js/app.js" defer></script>
+
+    <!-- link a main.js -->
+    <script src="./js/main.js" defer></script>
+
+</head>
+
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-secondary fixed-top">
+      <div class="container">
+      
+        <a class="navbar-brand fs-3 text-white" href="#">TIENDA TECNO</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav m-auto mb-2 mb-lg-0 gap-4">
+            <li class="nav-item">
+              <a class="nav-link active text-white fs-4 fw-bold" aria-current="page" href="#">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-white fs-4 fw-bold" aria-current="page" href="#">Productos</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search" id="form-busqueda">
+            <input class="form-control me-2" type="search" placeholder="Que queres comprar?" id="input-busqueda" aria-label="Search"/>
+            <button type="button" class="btn btn-outline-warning" type="submit">Buscar</button>
+          </form>
+        </div>
+      
+      </div>
+    </nav>
+
+
+    <!-- Contenedor dinámico de productos -->
+    <main class="container my-4">
+
+      
+  <section id="productos" class="row g-3">
+    
+        
+  </section>
+      
+
+  <section>
+    <h2>Mi carrito</h2>
+
+    <div id="carrito">
+      <!-- Los productos se imprimen desde JavaScript -->
+    </div>
+
+    <hr class="linea-carrito">
+
+    <div>
+      <p id="total-carrito"></p>
+    </div>
+
+    <button class="boton-carrito boton-vaciar" id="vaciar-carrito">Vaciar carrito</button>
+    <button class="boton-carrito boton-comprar" id="comprar-carrito">Finalizar compra</button>
+  </section>
+      
+    </main>
+
+
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>
